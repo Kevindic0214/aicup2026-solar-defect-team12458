@@ -12,7 +12,7 @@ This repository holds the complete code of TEAM_12458's final submission. It cov
 |---|---|---|
 | Competition data (train, test, supplement) | Organizer NDA | AIdea data tab. Extract into `data/` (layout below). |
 | Official baseline `aicup_pv_baseline` (code + PRB-FPN and Qwen SFT weights) | Organizer-provided. We use it unmodified. | AIdea data tab. Place it at `external/aicup_pv_baseline/`. |
-| Team weights (YOLO11s-seg, ConvNeXt-Tiny) | Too large for git | Google Drive link in the report (section 柒) and in `WEIGHTS.md`. Place them under `weights/`. |
+| Team weights (YOLO11s-seg, ConvNeXt-Tiny) | Too large for git | [Google Drive](https://drive.google.com/drive/folders/19DYWgVa2R7JbFeP-Xz86O8vp49Hp_2fX?usp=sharing). Download the whole folder; it is the `weights/` folder itself. |
 
 Expected layout after setup:
 

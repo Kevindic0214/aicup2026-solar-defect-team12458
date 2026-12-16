@@ -1,6 +1,7 @@
 # Team weights
 
-Download link: see the report, section 柒 (Google Drive). Put the files under `weights/` with the layout below.
+Download (Google Drive, public): https://drive.google.com/drive/folders/19DYWgVa2R7JbFeP-Xz86O8vp49Hp_2fX?usp=sharing
+The Drive folder is the `weights/` folder itself. Put the files under `weights/` with the layout below.
 Check each file with `shasum -a 256 <file>` (macOS) or `sha256sum <file>` (Linux).
 
 | File | Size (bytes) | SHA-256 | Trained on |
