@@ -41,7 +41,7 @@ uv sync
 ./run_inference.sh
 ```
 
-The script runs eight stages and writes `submissions/20261122-v10-ib-cnn-tilted-clean/submission.json`. It takes about 15 minutes on an Apple M5; Qwen text generation on CPU is the slowest stage, at about 4.5 minutes.
+The script runs eight stages and writes `submissions/20261122-v10-ib-cnn-tilted-clean/submission.json`. A full run takes about 31 minutes on an Apple M5, summed from separate measurements: 931 s for everything except stage 4, plus 375 s (IR) and 568 s (EO) for the ConvNeXt step, which is the slowest. With `SKIP_CNN=1`, which reuses saved ConvNeXt outputs, it takes about 15 minutes.
 
 | Stage | Script | Output in `outputs/preds/` |
 |---|---|---|
