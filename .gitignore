@@ -1,0 +1,10 @@
+data
+external
+weights/
+outputs/
+submissions/
+.venv/
+__pycache__/
+*.pt
+*.pth
+*.safetensors

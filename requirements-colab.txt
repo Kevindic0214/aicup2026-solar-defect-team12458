@@ -1,0 +1,10 @@
+# Colab installs: same versions as uv.lock for the packages that affect results.
+# torch, torchvision, numpy, opencv and pillow come preinstalled on Colab (CUDA builds) and are not reinstalled;
+# the notebook prints their versions into outputs/logs/env.txt for the report.
+ultralytics==8.4.213
+bert-score==0.3.12
+transformers==4.57.6
+shapely==2.2.0
+pyyaml==6.0.3
+pytest
+scikit-learn==1.9.1
